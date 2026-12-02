@@ -1,6 +1,3 @@
-from collections import OrderedDict
-
-
 file = open("day1.txt", "r")
 content = file.read()
 dict = {}
